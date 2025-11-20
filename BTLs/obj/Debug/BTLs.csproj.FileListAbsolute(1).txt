@@ -1,0 +1,151 @@
+D:\WebApplication2\BTLs\BTLs\bin\Debug\BTLs.exe.config
+D:\WebApplication2\BTLs\BTLs\bin\Debug\BTLs.exe
+D:\WebApplication2\BTLs\BTLs\bin\Debug\BTLs.pdb
+D:\WebApplication2\BTLs\BTLs\obj\Debug\BTLs.csproj.AssemblyReference.cache
+D:\WebApplication2\BTLs\BTLs\obj\Debug\BTLs.DangKy.resources
+D:\WebApplication2\BTLs\BTLs\obj\Debug\BTLs.Properties.Resources.resources
+D:\WebApplication2\BTLs\BTLs\obj\Debug\BTLs.csproj.GenerateResource.cache
+D:\WebApplication2\BTLs\BTLs\obj\Debug\BTLs.csproj.CoreCompileInputs.cache
+D:\WebApplication2\BTLs\BTLs\obj\Debug\BTLs.exe
+D:\WebApplication2\BTLs\BTLs\obj\Debug\BTLs.pdb
+D:\WebApplication2\BTLs\BTLs\obj\Debug\BTLs.exe.config
+D:\WebApplication2\BTLs\BTLs\obj\Debug\BTLs.DangNhap.resources
+D:\WebApplication2\BTLs\BTLs\obj\Debug\BTLs.QuenMatKhau.resources
+D:\WebApplication2\BTLs\BTLs\bin\Debug\DuLieu.mdf
+D:\WebApplication2\BTLs\BTLs\bin\Debug\DuLieu_log.ldf
+D:\WebApplication2\BTLs\BTLs\obj\Debug\BTLs.Home.resources
+D:\WebApplication2\BTLs\BTLs\obj\Debug\BTLs.Men.resources
+D:\WebApplication2\BTLs\BTLs\obj\Debug\BTLs.Admin.resources
+D:\WebApplication2\BTLs\BTLs\obj\Debug\BTLs.Girl.resources
+D:\WebApplication2\BTLs\BTLs\obj\Debug\BTLs.Kids.resources
+D:\WebApplication2\BTLs\BTLs\obj\Debug\BTLs.HoaDon.resources
+D:\WebApplication2\BTLs\BTLs\obj\Debug\BTLs.KhachHang.resources
+D:\WebApplication2\BTLs\BTLs\obj\Debug\BTLs.LienLac.resources
+D:\Tải\BTLs\BTLs\BTLs\bin\Debug\DuLieu.mdf
+D:\Tải\BTLs\BTLs\BTLs\bin\Debug\DuLieu_log.ldf
+D:\Tải\BTLs\BTLs\BTLs\bin\Debug\BTLs.exe.config
+D:\Tải\BTLs\BTLs\BTLs\bin\Debug\BTLs.exe
+D:\Tải\BTLs\BTLs\BTLs\bin\Debug\BTLs.pdb
+D:\Tải\BTLs\BTLs\BTLs\obj\Debug\BTLs.csproj.AssemblyReference.cache
+D:\Tải\BTLs\BTLs\BTLs\obj\Debug\BTLs.exe.config
+D:\Tải\BTLs\BTLs\BTLs\obj\Debug\BTLs.Admin.resources
+D:\Tải\BTLs\BTLs\BTLs\obj\Debug\BTLs.DangKy.resources
+D:\Tải\BTLs\BTLs\BTLs\obj\Debug\BTLs.DangNhap.resources
+D:\Tải\BTLs\BTLs\BTLs\obj\Debug\BTLs.Girl.resources
+D:\Tải\BTLs\BTLs\BTLs\obj\Debug\BTLs.HoaDon.resources
+D:\Tải\BTLs\BTLs\BTLs\obj\Debug\BTLs.Home.resources
+D:\Tải\BTLs\BTLs\BTLs\obj\Debug\BTLs.KhachHang.resources
+D:\Tải\BTLs\BTLs\BTLs\obj\Debug\BTLs.Kids.resources
+D:\Tải\BTLs\BTLs\BTLs\obj\Debug\BTLs.LienLac.resources
+D:\Tải\BTLs\BTLs\BTLs\obj\Debug\BTLs.Men.resources
+D:\Tải\BTLs\BTLs\BTLs\obj\Debug\BTLs.Properties.Resources.resources
+D:\Tải\BTLs\BTLs\BTLs\obj\Debug\BTLs.QuenMatKhau.resources
+D:\Tải\BTLs\BTLs\BTLs\obj\Debug\BTLs.csproj.GenerateResource.cache
+D:\Tải\BTLs\BTLs\BTLs\obj\Debug\BTLs.csproj.CoreCompileInputs.cache
+D:\Tải\BTLs\BTLs\BTLs\obj\Debug\BTLs.exe
+D:\Tải\BTLs\BTLs\BTLs\obj\Debug\BTLs.pdb
+D:\Tải\BTLs\BTLs\BTLs\obj\Debug\BTLs.LienLacHome.resources
+D:\Tải\BTLs\BTLs\BTLs\obj\Debug\BTLs.GioHang.resources
+C:\Users\Admin\Downloads\BTLs\BTLs\BTLs\bin\Debug\DuLieu.mdf
+C:\Users\Admin\Downloads\BTLs\BTLs\BTLs\bin\Debug\DuLieu_log.ldf
+C:\Users\Admin\Downloads\BTLs\BTLs\BTLs\bin\Debug\BTLs.exe.config
+C:\Users\Admin\Downloads\BTLs\BTLs\BTLs\bin\Debug\BTLs.exe
+C:\Users\Admin\Downloads\BTLs\BTLs\BTLs\bin\Debug\BTLs.pdb
+C:\Users\Admin\Downloads\BTLs\BTLs\BTLs\obj\Debug\BTLs.csproj.AssemblyReference.cache
+C:\Users\Admin\Downloads\BTLs\BTLs\BTLs\obj\Debug\BTLs.exe.config
+C:\Users\Admin\Downloads\BTLs\BTLs\BTLs\obj\Debug\BTLs.Admin.resources
+C:\Users\Admin\Downloads\BTLs\BTLs\BTLs\obj\Debug\BTLs.DangKy.resources
+C:\Users\Admin\Downloads\BTLs\BTLs\BTLs\obj\Debug\BTLs.DangNhap.resources
+C:\Users\Admin\Downloads\BTLs\BTLs\BTLs\obj\Debug\BTLs.GioHang.resources
+C:\Users\Admin\Downloads\BTLs\BTLs\BTLs\obj\Debug\BTLs.Girl.resources
+C:\Users\Admin\Downloads\BTLs\BTLs\BTLs\obj\Debug\BTLs.HoaDon.resources
+C:\Users\Admin\Downloads\BTLs\BTLs\BTLs\obj\Debug\BTLs.Home.resources
+C:\Users\Admin\Downloads\BTLs\BTLs\BTLs\obj\Debug\BTLs.KhachHang.resources
+C:\Users\Admin\Downloads\BTLs\BTLs\BTLs\obj\Debug\BTLs.Kids.resources
+C:\Users\Admin\Downloads\BTLs\BTLs\BTLs\obj\Debug\BTLs.LienLac.resources
+C:\Users\Admin\Downloads\BTLs\BTLs\BTLs\obj\Debug\BTLs.LienLacHome.resources
+C:\Users\Admin\Downloads\BTLs\BTLs\BTLs\obj\Debug\BTLs.Men.resources
+C:\Users\Admin\Downloads\BTLs\BTLs\BTLs\obj\Debug\BTLs.Properties.Resources.resources
+C:\Users\Admin\Downloads\BTLs\BTLs\BTLs\obj\Debug\BTLs.QuenMatKhau.resources
+C:\Users\Admin\Downloads\BTLs\BTLs\BTLs\obj\Debug\BTLs.csproj.GenerateResource.cache
+C:\Users\Admin\Downloads\BTLs\BTLs\BTLs\obj\Debug\BTLs.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Downloads\BTLs\BTLs\BTLs\obj\Debug\BTLs.exe
+C:\Users\Admin\Downloads\BTLs\BTLs\BTLs\obj\Debug\BTLs.pdb
+C:\Users\Admin\Downloads\BTLs\BTLs\BTLs\obj\Debug\BTLs.ChiTietHoaDon.resources
+E:\Code\CSharp\BTLs (1)\BTLs\BTLs\BTLs\bin\Debug\DuLieu.mdf
+E:\Code\CSharp\BTLs (1)\BTLs\BTLs\BTLs\bin\Debug\DuLieu_log.ldf
+E:\Code\CSharp\BTLs (1)\BTLs\BTLs\BTLs\bin\Debug\BTLs.exe.config
+E:\Code\CSharp\BTLs (1)\BTLs\BTLs\BTLs\bin\Debug\BTLs.exe
+E:\Code\CSharp\BTLs (1)\BTLs\BTLs\BTLs\bin\Debug\BTLs.pdb
+E:\Code\CSharp\BTLs (1)\BTLs\BTLs\BTLs\obj\Debug\BTLs.csproj.AssemblyReference.cache
+E:\Code\CSharp\BTLs (1)\BTLs\BTLs\BTLs\obj\Debug\BTLs.Admin.resources
+E:\Code\CSharp\BTLs (1)\BTLs\BTLs\BTLs\obj\Debug\BTLs.ChiTietHoaDon.resources
+E:\Code\CSharp\BTLs (1)\BTLs\BTLs\BTLs\obj\Debug\BTLs.DangKy.resources
+E:\Code\CSharp\BTLs (1)\BTLs\BTLs\BTLs\obj\Debug\BTLs.DangNhap.resources
+E:\Code\CSharp\BTLs (1)\BTLs\BTLs\BTLs\obj\Debug\BTLs.GioHang.resources
+E:\Code\CSharp\BTLs (1)\BTLs\BTLs\BTLs\obj\Debug\BTLs.Girl.resources
+E:\Code\CSharp\BTLs (1)\BTLs\BTLs\BTLs\obj\Debug\BTLs.HoaDon.resources
+E:\Code\CSharp\BTLs (1)\BTLs\BTLs\BTLs\obj\Debug\BTLs.Home.resources
+E:\Code\CSharp\BTLs (1)\BTLs\BTLs\BTLs\obj\Debug\BTLs.KhachHang.resources
+E:\Code\CSharp\BTLs (1)\BTLs\BTLs\BTLs\obj\Debug\BTLs.Kids.resources
+E:\Code\CSharp\BTLs (1)\BTLs\BTLs\BTLs\obj\Debug\BTLs.LienLac.resources
+E:\Code\CSharp\BTLs (1)\BTLs\BTLs\BTLs\obj\Debug\BTLs.LienLacHome.resources
+E:\Code\CSharp\BTLs (1)\BTLs\BTLs\BTLs\obj\Debug\BTLs.Men.resources
+E:\Code\CSharp\BTLs (1)\BTLs\BTLs\BTLs\obj\Debug\BTLs.Properties.Resources.resources
+E:\Code\CSharp\BTLs (1)\BTLs\BTLs\BTLs\obj\Debug\BTLs.QuenMatKhau.resources
+E:\Code\CSharp\BTLs (1)\BTLs\BTLs\BTLs\obj\Debug\BTLs.csproj.GenerateResource.cache
+E:\Code\CSharp\BTLs (1)\BTLs\BTLs\BTLs\obj\Debug\BTLs.csproj.CoreCompileInputs.cache
+E:\Code\CSharp\BTLs (1)\BTLs\BTLs\BTLs\obj\Debug\BTLs.exe
+E:\Code\CSharp\BTLs (1)\BTLs\BTLs\BTLs\obj\Debug\BTLs.pdb
+E:\Code\CSharp\BTLs (1)\BTLs\BTLs\BTLs\obj\Debug\BTLs.exe.config
+E:\Code\CSharp\BTLs\BTLs\bin\Debug\BTLs.exe.config
+E:\Code\CSharp\BTLs\BTLs\bin\Debug\BTLs.exe
+E:\Code\CSharp\BTLs\BTLs\bin\Debug\BTLs.pdb
+E:\Code\CSharp\BTLs\BTLs\obj\Debug\BTLs.csproj.AssemblyReference.cache
+E:\Code\CSharp\BTLs\BTLs\obj\Debug\BTLs.exe.config
+E:\Code\CSharp\BTLs\BTLs\obj\Debug\BTLs.Admin.resources
+E:\Code\CSharp\BTLs\BTLs\obj\Debug\BTLs.ChiTietHoaDon.resources
+E:\Code\CSharp\BTLs\BTLs\obj\Debug\BTLs.DangKy.resources
+E:\Code\CSharp\BTLs\BTLs\obj\Debug\BTLs.DangNhap.resources
+E:\Code\CSharp\BTLs\BTLs\obj\Debug\BTLs.GioHang.resources
+E:\Code\CSharp\BTLs\BTLs\obj\Debug\BTLs.Girl.resources
+E:\Code\CSharp\BTLs\BTLs\obj\Debug\BTLs.HoaDon.resources
+E:\Code\CSharp\BTLs\BTLs\obj\Debug\BTLs.Home.resources
+E:\Code\CSharp\BTLs\BTLs\obj\Debug\BTLs.KhachHang.resources
+E:\Code\CSharp\BTLs\BTLs\obj\Debug\BTLs.Kids.resources
+E:\Code\CSharp\BTLs\BTLs\obj\Debug\BTLs.LienLac.resources
+E:\Code\CSharp\BTLs\BTLs\obj\Debug\BTLs.LienLacHome.resources
+E:\Code\CSharp\BTLs\BTLs\obj\Debug\BTLs.Men.resources
+E:\Code\CSharp\BTLs\BTLs\obj\Debug\BTLs.Properties.Resources.resources
+E:\Code\CSharp\BTLs\BTLs\obj\Debug\BTLs.QuenMatKhau.resources
+E:\Code\CSharp\BTLs\BTLs\obj\Debug\BTLs.csproj.GenerateResource.cache
+E:\Code\CSharp\BTLs\BTLs\obj\Debug\BTLs.csproj.CoreCompileInputs.cache
+E:\Code\CSharp\BTLs\BTLs\obj\Debug\BTLs.exe
+E:\Code\CSharp\BTLs\BTLs\obj\Debug\BTLs.pdb
+C:\Users\Admin\Downloads\BTLs (1)\BTLs\BTLs\bin\Debug\BTLs.exe.config
+C:\Users\Admin\Downloads\BTLs (1)\BTLs\BTLs\bin\Debug\BTLs.exe
+C:\Users\Admin\Downloads\BTLs (1)\BTLs\BTLs\bin\Debug\BTLs.pdb
+C:\Users\Admin\Downloads\BTLs (1)\BTLs\BTLs\obj\Debug\BTLs.csproj.AssemblyReference.cache
+C:\Users\Admin\Downloads\BTLs (1)\BTLs\BTLs\obj\Debug\BTLs.exe.config
+C:\Users\Admin\Downloads\BTLs (1)\BTLs\BTLs\obj\Debug\BTLs.Admin.resources
+C:\Users\Admin\Downloads\BTLs (1)\BTLs\BTLs\obj\Debug\BTLs.ChiTietHoaDon.resources
+C:\Users\Admin\Downloads\BTLs (1)\BTLs\BTLs\obj\Debug\BTLs.DangKy.resources
+C:\Users\Admin\Downloads\BTLs (1)\BTLs\BTLs\obj\Debug\BTLs.DangNhap.resources
+C:\Users\Admin\Downloads\BTLs (1)\BTLs\BTLs\obj\Debug\BTLs.GioHang.resources
+C:\Users\Admin\Downloads\BTLs (1)\BTLs\BTLs\obj\Debug\BTLs.Girl.resources
+C:\Users\Admin\Downloads\BTLs (1)\BTLs\BTLs\obj\Debug\BTLs.HoaDon.resources
+C:\Users\Admin\Downloads\BTLs (1)\BTLs\BTLs\obj\Debug\BTLs.Home.resources
+C:\Users\Admin\Downloads\BTLs (1)\BTLs\BTLs\obj\Debug\BTLs.KhachHang.resources
+C:\Users\Admin\Downloads\BTLs (1)\BTLs\BTLs\obj\Debug\BTLs.Kids.resources
+C:\Users\Admin\Downloads\BTLs (1)\BTLs\BTLs\obj\Debug\BTLs.LienLac.resources
+C:\Users\Admin\Downloads\BTLs (1)\BTLs\BTLs\obj\Debug\BTLs.LienLacHome.resources
+C:\Users\Admin\Downloads\BTLs (1)\BTLs\BTLs\obj\Debug\BTLs.Men.resources
+C:\Users\Admin\Downloads\BTLs (1)\BTLs\BTLs\obj\Debug\BTLs.Properties.Resources.resources
+C:\Users\Admin\Downloads\BTLs (1)\BTLs\BTLs\obj\Debug\BTLs.QuenMatKhau.resources
+C:\Users\Admin\Downloads\BTLs (1)\BTLs\BTLs\obj\Debug\BTLs.csproj.GenerateResource.cache
+C:\Users\Admin\Downloads\BTLs (1)\BTLs\BTLs\obj\Debug\BTLs.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Downloads\BTLs (1)\BTLs\BTLs\obj\Debug\BTLs.exe
+C:\Users\Admin\Downloads\BTLs (1)\BTLs\BTLs\obj\Debug\BTLs.pdb
+C:\Users\Admin\Downloads\BTLs (1)\BTLs\BTLs\obj\Debug\BTLs.Home.Form1.resources
+C:\Users\Admin\Downloads\BTLs (1)\BTLs\BTLs\obj\Debug\BTLs.Home1.resources
+C:\Users\Admin\Downloads\BTLs (1)\BTLs\BTLs\obj\Debug\BTLs.Home.TrangChu.resources
